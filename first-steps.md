@@ -1,7 +1,7 @@
-# generate a simple list:
+# generating a simple list:
 
 1. Visit a window 
-1. __ opens a menu (if not repead)
+1. __ opens a menu (if not repeat)
 1. press 1 
 
 now list is will be created in:
