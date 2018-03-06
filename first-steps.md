@@ -31,4 +31,4 @@ press number and its writes vor you:
 hello world
 
 # please visit Source/help
-https://github.com/sl5net/global-IntelliSense-everywhere/tree/master/Source/help
+[Source/help](# please visit Source/help https://github.com/sl5net/global-IntelliSense-everywhere/tree/master/Source/help)
