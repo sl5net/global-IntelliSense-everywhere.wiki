@@ -1,8 +1,8 @@
 *generate a simple list*
 
-# Visit a window 
-# __ opens a menu (if not repead)
-# press 1 
+1. Visit a window 
+1. __ opens a menu (if not repead)
+1. press 1 
 
 now list is will be created in:
 Wordlists\ActiveClass\ActiveClassTitle.txt 
