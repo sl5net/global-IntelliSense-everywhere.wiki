@@ -9,11 +9,12 @@ Wordlists\ActiveClass\ActiveClassTitle.txt
 
 *Include*
 per default something like ths is in every list addet:
-Example:<pre><code>
+Example:```<pre><code>
 #Include ..\_globalWordLists\_global.txt
 #Include ..\ChromeWidgetWin1\_global.txt
 ___your library open|rr||ahk|run,..\Wordlists\ChromeWidgetWin1\Gmail_Google_Chrome.txt
 </code></pre>
+```
 if you delete this lines (not recomandet) it doesent matter.
 the #Include includes other lists to your list (must be in the first lines).
 
