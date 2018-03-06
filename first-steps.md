@@ -11,7 +11,6 @@ Wordlists\ActiveClass\ActiveClassTitle.txt
 ## Include 
 per default something like ths is in every list addet:
 Example:
-
 `
 #Include ..\_globalWordLists\_global.txt
 #Include ..\ChromeWidgetWin1\_global.txt
