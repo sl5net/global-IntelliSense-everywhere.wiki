@@ -1,4 +1,4 @@
-*generate a simple list*
+# generate a simple list:
 
 1. Visit a window 
 1. __ opens a menu (if not repead)
@@ -7,7 +7,7 @@
 now list is will be created in:
 Wordlists\ActiveClass\ActiveClassTitle.txt 
 
-*Include*
+# Include
 per default something like ths is in every list addet:
 Example:```<pre><code>
 #Include ..\_globalWordLists\_global.txt
@@ -22,7 +22,7 @@ the ___your library open|rr||ahk|run,..\Wordlists\ChromeWidgetWin1\Gmail_Google_
 is the first real list entry in this line with vissible effect.
 if you choose it it opens the file Gmail_Google_Chrome.txt in your defoult editor (for e.g. notepad++)
 
-add some text to a list:
+## add some text to a list:
 
 Example:
 <pre><code>hello world</code></pre>
