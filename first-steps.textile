@@ -1,6 +1,6 @@
 *generate a simple list*
 
-# Visit the window 
+# Visit a window 
 # __ opens a menu (if not repead)
 # press 1 
 
@@ -20,3 +20,11 @@ the #Include includes other lists to your list (must be in the first lines).
 the ___your library open|rr||ahk|run,..\Wordlists\ChromeWidgetWin1\Gmail_Google_Chrome.txt
 is the first real list entry in this line with vissible effect.
 if you choose it it opens the file Gmail_Google_Chrome.txt in your defoult editor (for e.g. notepad++)
+
+add some text to a list:
+
+Example:
+<pre><code>hello world</code></pre>
+focus your window again and start typing: he
+press number and its writes vor you:
+hello world
