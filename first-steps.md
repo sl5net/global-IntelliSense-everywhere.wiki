@@ -7,7 +7,7 @@
 now list is will be created in:
 Wordlists\ActiveClass\ActiveClassTitle.txt 
 
-# Include
+# Include:
 per default something like ths is in every list addet:
 Example:```<pre><code>
 #Include ..\_globalWordLists\_global.txt
@@ -29,3 +29,6 @@ Example:
 focus your window again and start typing: he
 press number and its writes vor you:
 hello world
+
+# please visit Source/help
+https://github.com/sl5net/global-IntelliSense-everywhere/tree/master/Source/help
